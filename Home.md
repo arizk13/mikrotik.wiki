@@ -17,5 +17,5 @@ RouterOS es un sistema versátil, con un gran soporte por parte de MikroTik, tan
 ### Uso profecional
 >"Nuestro nuevo router, el CCR1072, es alimentado por una CPU de núcleo Tilera 72, cada núcleo tiene una velocidad de 1 GHz, y para utilizar plenamente este poder, el CCR1072 está equipado con ocho puertos 10G SFP + conectados de forma independiente. La unidad viene equipada con instalada RouterOS L6, 16 GB de RAM ECC incorporado, pantalla táctil LCD a color, dos (conexión en caliente) fuentes de alimentación desmontables para la redundancia, ranura para tarjeta inteligente, micro USB, USB de tamaño regular, microSD y M.2 2x ranuras para almacenamiento adicional. Gracias al procesador 72 de núcleo único y puertos que están conectados directamente a la CPU, CCR1072 es capaz de más de 120 millones de paquetes por segundo" ~Anonimo
 ***
-#Productos 
+# Productos 
 > Se puede apreciar la gran cantidad de gama en Ethernet routers, muchos de estos según sus características es el costo en el que se pueden adquirir; aqui dejo un [enlace](https://mikrotik.com/products/) de los diferentes tipos.
